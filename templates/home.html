@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeTransact - AI-Powered Fraud Detection & Alert System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+            line-height: 1.6;
+            color: #1a1a2e;
+            overflow-x: hidden;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            background-attachment: fixed;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+
+        .btn-secondary:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8rem 2rem 4rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            color: white;
+            text-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: rgba(255, 255, 255, 0.95);
+            margin-bottom: 2.5rem;
+            line-height: 1.8;
+            text-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .hero-buttons .btn {
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-align: center;
+            color: white;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+        }
+
+        /* Glassmorphism Cards */
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-content {
+            color: white;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        /* Lists */
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-list li {
+            padding: 1rem 0;
+            padding-left: 2.5rem;
+            position: relative;
+            color: white;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4ade80;
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        .bullet-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .bullet-list li {
+            padding: 0.8rem 0;
+            padding-left: 2rem;
+            position: relative;
+            color: white;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .bullet-list li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #fbbf24;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        /* Grid Layouts */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .grid-item {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .grid-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .grid-item h3 {
+            color: white;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .grid-item p {
+            color: rgba(255, 255, 255, 0.95);
+            line-height: 1.8;
+        }
+
+        /* Challenge Solution Cards */
+        .challenge-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid #fbbf24;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .challenge-card strong {
+            color: #fbbf24;
+            font-size: 1.1rem;
+        }
+
+        .challenge-card p {
+            color: white;
+            margin-top: 0.5rem;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        .footer {
+            background: rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+            padding: 3rem 2rem;
+            text-align: center;
+            color: white;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer p {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        /* Icons */
+        .icon {
+            font-size: 1.5rem;
+            margin-right: 0.5rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .nav-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-buttons {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Decorative Elements */
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🏦 SafeTransact</div>
+            <div class="nav-buttons">
+                <a href="/login" class="btn btn-secondary">Login</a>
+                <a href="/register" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>SafeTransact</h1>
+            <h2 style="font-size: 1.8rem; font-weight: 600; color: rgba(255, 255, 255, 0.95); margin-bottom: 1rem;">AI Powered Fraud Detection & Alert System</h2>
+            <p class="hero-subtitle">
+                SafeTransact protects online banking and card payments using advanced AI.
+                Our system detects suspicious activity instantly and alerts both customers and the bank — ensuring smarter, faster, and more secure transactions.
+            </p>
+            <div class="hero-buttons">
+                <a href="/login" class="btn btn-primary">Get Started</a>
+                <a href="/register" class="btn btn-secondary">Create Account</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Statement -->
+    <section class="section">
+        <h2 class="section-title">🎤 Problem Statement</h2>
+        <div class="card">
+            <div class="card-content">
+                Online transactions have increased massively — but so have fraud cases.
+                Traditional rule-based systems fail to detect evolving fraud techniques.
+                SafeTransact solves this by using machine learning to detect anomalies in real time and prevent financial losses.
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Scope -->
+    <section class="section">
+        <h2 class="section-title">📘 Project Scope</h2>
+        <p class="section-subtitle">The scope of SafeTransact includes:</p>
+        <div class="card">
+            <ul class="feature-list">
+                <li>A machine-learning model trained for accurate fraud detection</li>
+                <li>A secure SQL database to store transaction records</li>
+                <li>A Flask backend to connect all modules</li>
+                <li>An admin dashboard for monitoring alerts</li>
+                <li>A user interface for customers to view their transactions</li>
+                <li>Strong data privacy and scalability</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Project Objectives -->
+    <section class="section">
+        <h2 class="section-title">🎯 Project Objectives</h2>
+        <div class="grid">
+            <div class="grid-item">
+                <h3><span class="icon">🤖</span>ML Model Training</h3>
+                <p>Train a fraud detection ML model with high accuracy and real-time prediction capabilities.</p>
+            </div>
+            <div class="grid-item">
+                <h3><span class="icon">🔒</span>Secure Database</h3>
+                <p>Create a secure database infrastructure to store and manage transaction records safely.</p>
+            </div>
+            <div class="grid-item">
+                <h3><span class="icon">🔗</span>Flask Integration</h3>
+                <p>Integrate end-to-end using Flask to connect ML models, database, and user interfaces seamlessly.</p>
+            </div>
+            <div class="grid-item">
+                <h3><span class="icon">📊</span>Admin Dashboard</h3>
+                <p>Build an admin dashboard for real-time alerts and comprehensive fraud monitoring.</p>
+            </div>
+            <div class="grid-item">
+                <h3><span class="icon">👤</span>User Module</h3>
+                <p>Build a user module that sends fraud warnings and provides transaction transparency.</p>
+            </div>
+            <div class="grid-item">
+                <h3><span class="icon">🛡️</span>Privacy & Scalability</h3>
+                <p>Ensure strong privacy protection and system scalability for enterprise-level deployment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Areas -->
+    <section class="section">
+        <h2 class="section-title">🌍 Application Areas</h2>
+        <div class="grid">
+            <div class="grid-item">
+                <h3><span class="icon">💳</span>Online Banking</h3>
+                <p>Protect online banking transactions and account activities in real-time.</p>
+            </div>
+            <div class="grid-item">
+                <h3><span class="icon">💳</span>Card Transactions</h3>
+                <p>Monitor credit and debit card transactions for suspicious patterns.</p>
+            </div>
+            <div class="grid-item">
+                <h3><span class="icon">📱</span>Mobile Payments</h3>
+                <p>Secure mobile payments and UPI transactions with instant fraud detection.</p>
+            </div>
+            <div class="grid-item">
+                <h3><span class="icon">🛒</span>E-commerce</h3>
+                <p>Protect online shopping transactions and payment gateways.</p>
+            </div>
+            <div class="grid-item">
+                <h3><span class="icon">🏦</span>Insurance & Loans</h3>
+                <p>Verify insurance claims and loan applications for fraudulent activities.</p>
+            </div>
+            <div class="grid-item">
+                <h3><span class="icon">🚀</span>FinTech Apps</h3>
+                <p>Integrate fraud detection into modern FinTech applications and platforms.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenges & Solutions -->
+    <section class="section">
+        <h2 class="section-title">⚠️ Challenges & Solutions</h2>
+        <div class="card">
+            <div class="challenge-card">
+                <strong>Data Imbalance</strong>
+                <p>→ Solved using SMOTE and class weighting techniques to balance fraud and non-fraud cases.</p>
+            </div>
+            <div class="challenge-card">
+                <strong>Evolving Fraud Techniques</strong>
+                <p>→ Solved by retraining model regularly with latest fraud patterns and adaptive learning.</p>
+            </div>
+            <div class="challenge-card">
+                <strong>Real-time Detection</strong>
+                <p>→ Solved using Flask APIs with optimized model inference for instant fraud prediction.</p>
+            </div>
+            <div class="challenge-card">
+                <strong>Privacy & Security</strong>
+                <p>→ Encryption, HTTPS, and role-based access control ensure data protection and compliance.</p>
+            </div>
+            <div class="challenge-card">
+                <strong>Model Interpretability</strong>
+                <p>→ SHAP/LIME integration provides transparent fraud detection explanations.</p>
+            </div>
+            <div class="challenge-card">
+                <strong>Integration Complexity</strong>
+                <p>→ Modular architecture enables seamless integration with existing banking systems.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>SafeTransact — Smart, Fast and Secure Fraud Prevention for Modern Banking.</p>
+    </footer>
+</body>
+</html>
+
+

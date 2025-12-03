@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction History - Fraud Detection System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2>🏦 Fraud Detection System</h2>
+            <div class="nav-links">
+                <a href="{{ url_for('user_dashboard') }}" class="btn btn-sm btn-secondary">Dashboard</a>
+                <a href="{{ url_for('make_transaction') }}" class="btn btn-sm btn-primary">Make Transaction</a>
+                <a href="{{ url_for('logout') }}" class="btn btn-sm btn-danger">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="dashboard-header">
+            <h1>Transaction History</h1>
+            <p>All your transactions</p>
+        </div>
+
+        {% if transactions %}
+            <div class="table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                            <th>Old Balance Org</th>
+                            <th>Old Balance Dest</th>
+                            <th>Step</th>
+                            <th>Fraud Status</th>
+                            <th>Fraud Probability</th>
+                            <th>Date & Time</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for transaction in transactions %}
+                        <tr class="{% if transaction.isFraud == 1 %}fraud-row{% endif %}">
+                            <td>{{ transaction.id }}</td>
+                            <td><span class="badge badge-{{ transaction.type.lower() }}">{{ transaction.type }}</span></td>
+                            <td>${{ "%.2f"|format(transaction.amount) }}</td>
+                            <td>${{ "%.2f"|format(transaction.oldbalanceOrg) }}</td>
+                            <td>${{ "%.2f"|format(transaction.oldbalanceDest) }}</td>
+                            <td>{{ transaction.step }}</td>
+                            <td>
+                                {% if transaction.isFraud == 1 %}
+                                    <span class="badge badge-danger">⚠️ FRAUD</span>
+                                {% else %}
+                                    <span class="badge badge-success">✓ SAFE</span>
+                                {% endif %}
+                            </td>
+                            <td>
+                                <span class="probability {% if transaction.probability > 0.5 %}high-prob{% elif transaction.probability > 0.3 %}medium-prob{% else %}low-prob{% endif %}">
+                                    {{ "%.2f"|format(transaction.probability * 100) }}%
+                                </span>
+                            </td>
+                            <td>{{ transaction.timestamp.strftime('%Y-%m-%d %H:%M:%S') }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="summary-box">
+                <h3>Summary</h3>
+                <p><strong>Total Transactions:</strong> {{ transactions|length }}</p>
+                <p><strong>Fraudulent Transactions:</strong> 
+                    {% set fraud_count = transactions|selectattr('isFraud', 'equalto', 1)|list|length %}
+                    {{ fraud_count }}
+                </p>
+                <p><strong>Safe Transactions:</strong> {{ transactions|length - fraud_count }}</p>
+            </div>
+        {% else %}
+            <div class="empty-state">
+                <p>No transactions found. <a href="{{ url_for('make_transaction') }}">Make your first transaction</a></p>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>
+
+

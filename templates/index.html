@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fraud Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Credit Card / Bank Transaction Fraud Detection</h1>
+        <form method="POST">
+            <label>Transaction Type:</label>
+            <select name="type" required>
+                <option value="PAYMENT">PAYMENT</option>
+                <option value="TRANSFER">TRANSFER</option>
+                <option value="CASH_OUT">CASH_OUT</option>
+                <option value="DEBIT">DEBIT</option>
+            </select>
+
+            <label>Amount:</label>
+            <input type="number" step="0.01" name="amount" required>
+
+            <label>Sender Balance Before:</label>
+            <input type="number" step="0.01" name="oldbalanceOrg" required>
+
+            <label>Receiver Balance Before:</label>
+            <input type="number" step="0.01" name="oldbalanceDest" required>
+
+            <label>Time Step (hour of day):</label>
+            <input type="number" min="0" max="24" name="step" required>
+
+            <button type="submit">Predict Fraud</button>
+        </form>
+
+        {% if prediction is not none %}
+            <div class="result">
+                <h2>Prediction: {{ 'Fraud' if prediction==1 else 'Not Fraud' }}</h2>
+                <p>Fraud Probability: {{ (probability*100)|round(2) }}%</p>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Transaction - Fraud Detection System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2>🏦 Fraud Detection System</h2>
+            <div class="nav-links">
+                <span>Balance: <strong>${{ "%.2f"|format(user.balance) if user.balance else "0.00" }}</strong></span>
+                <a href="{{ url_for('user_dashboard') }}" class="btn btn-sm btn-secondary">Dashboard</a>
+                <a href="{{ url_for('logout') }}" class="btn btn-sm btn-danger">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <div class="form-container">
+            <div class="form-box">
+                <h1>💳 Make Transaction</h1>
+                <p class="subtitle">Current Balance: <strong>${{ "%.2f"|format(user.balance) if user.balance else "0.00" }}</strong></p>
+
+                <form method="POST" action="{{ url_for('make_transaction') }}" id="transactionForm">
+                    <div class="form-group">
+                        <label for="type">Transaction Type *</label>
+                        <select id="type" name="type" required onchange="toggleReceiverField()">
+                            <option value="">Select type</option>
+                            <option value="PAYMENT">PAYMENT</option>
+                            <option value="TRANSFER">TRANSFER</option>
+                            <option value="CASH_OUT">CASH_OUT</option>
+                            <option value="DEBIT">DEBIT</option>
+                        </select>
+                        <small>
+                            PAYMENT: Payment to merchant (no balance change)<br>
+                            TRANSFER: Transfer to another user<br>
+                            CASH_OUT: Withdraw cash<br>
+                            DEBIT: Debit transaction
+                        </small>
+                    </div>
+
+                    <div class="form-group" id="receiverGroup" style="display: none;">
+                        <label for="receiver_username">Receiver Username *</label>
+                        <input type="text" id="receiver_username" name="receiver_username" placeholder="Enter receiver's username">
+                        <small>Required for TRANSFER transactions</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="amount">Amount ($) *</label>
+                        <input type="number" id="amount" name="amount" step="0.01" min="0.01" required>
+                        <small>Maximum: ${{ "%.2f"|format(user.balance) if user.balance else "0.00" }}</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="step">Step (Hour of Day: 0-23) *</label>
+                        <input type="number" id="step" name="step" min="0" max="23" required>
+                        <small>Enter hour of the day (0-23)</small>
+                    </div>
+
+                    <div class="info-box" style="background: #e3f2fd; padding: 1rem; border-radius: 8px; margin: 1rem 0;">
+                        <strong>ℹ️ Note:</strong> Your current balance will be used automatically. 
+                        Balances will only be updated if the transaction is not flagged as fraudulent.
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Submit Transaction</button>
+                        <a href="{{ url_for('user_dashboard') }}" class="btn btn-secondary">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleReceiverField() {
+            const type = document.getElementById('type').value;
+            const receiverGroup = document.getElementById('receiverGroup');
+            const receiverInput = document.getElementById('receiver_username');
+            
+            if (type === 'TRANSFER') {
+                receiverGroup.style.display = 'block';
+                receiverInput.required = true;
+            } else {
+                receiverGroup.style.display = 'none';
+                receiverInput.required = false;
+                receiverInput.value = '';
+            }
+        }
+    </script>
+</body>
+</html>

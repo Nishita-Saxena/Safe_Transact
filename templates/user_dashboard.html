@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - Fraud Detection System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2>🏦 Fraud Detection System</h2>
+            <div class="nav-links">
+                <span>Welcome, <strong>{{ user.username }}</strong></span>
+                <span style="color: #28a745; font-weight: 600;">Balance: ${{ "%.2f"|format(user.balance) if user.balance else "0.00" }}</span>
+                <a href="{{ url_for('make_transaction') }}" class="btn btn-sm btn-primary">Make Transaction</a>
+                <a href="{{ url_for('transaction_history') }}" class="btn btn-sm btn-secondary">Transaction History</a>
+                <a href="{{ url_for('logout') }}" class="btn btn-sm btn-danger">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <div class="dashboard-header">
+            <h1>User Dashboard</h1>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card" style="border-left: 5px solid #28a745;">
+                <div class="stat-icon">💰</div>
+                <div class="stat-info">
+                    <h3>Current Balance</h3>
+                    <p class="stat-value">${{ "%.2f"|format(user.balance) if user.balance else "0.00" }}</p>
+                </div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-icon">📊</div>
+                <div class="stat-info">
+                    <h3>Total Transactions</h3>
+                    <p class="stat-value">{{ total_transactions }}</p>
+                </div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-icon">⚠️</div>
+                <div class="stat-info">
+                    <h3>Fraud Detected</h3>
+                    <p class="stat-value">{{ fraud_transactions }}</p>
+                </div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-icon">📈</div>
+                <div class="stat-info">
+                    <h3>Fraud Percentage</h3>
+                    <p class="stat-value">{{ fraud_percentage }}%</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Recent Transactions</h2>
+            {% if transactions %}
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Type</th>
+                                <th>Amount</th>
+                                <th>Step</th>
+                                <th>Fraud</th>
+                                <th>Probability</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for transaction in transactions %}
+                            <tr class="{% if transaction.isFraud == 1 %}fraud-row{% endif %}">
+                                <td>{{ transaction.id }}</td>
+                                <td><span class="badge badge-{{ transaction.type.lower() }}">{{ transaction.type }}</span></td>
+                                <td>${{ "%.2f"|format(transaction.amount) }}</td>
+                                <td>{{ transaction.step }}</td>
+                                <td>
+                                    {% if transaction.isFraud == 1 %}
+                                        <span class="badge badge-danger">FRAUD</span>
+                                    {% else %}
+                                        <span class="badge badge-success">SAFE</span>
+                                    {% endif %}
+                                </td>
+                                <td>{{ "%.2f"|format(transaction.probability * 100) }}%</td>
+                                <td>{{ transaction.timestamp.strftime('%Y-%m-%d %H:%M') }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            {% else %}
+                <div class="empty-state">
+                    <p>No transactions yet. <a href="{{ url_for('make_transaction') }}">Make your first transaction</a></p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>
+

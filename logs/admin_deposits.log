@@ -1,0 +1,466 @@
+2025-11-27 10:41:04,707 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 10:41:04,716 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-11-27 10:41:05,171 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:41:05] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-27 10:41:05,215 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:41:05] "[32mGET /user/dashboard HTTP/1.1[0m" 302 -
+2025-11-27 10:41:05,255 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:41:05] "GET /user/set-initial-balance HTTP/1.1" 200 -
+2025-11-27 10:41:05,393 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:41:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:41:19,890 - werkzeug - INFO -  * Detected change in 'C:\\Users\\neete\\Desktop\\FD\\app.py', reloading
+2025-11-27 10:41:27,914 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 10:41:27,927 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-11-27 10:41:28,323 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:41:28] "[32mPOST /user/set-initial-balance HTTP/1.1[0m" 302 -
+2025-11-27 10:41:28,323 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:41:28] "[32mPOST /user/set-initial-balance HTTP/1.1[0m" 302 -
+2025-11-27 10:41:28,398 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:41:28] "GET /user/dashboard HTTP/1.1" 200 -
+2025-11-27 10:41:28,531 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:41:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:41:37,137 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:41:37] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-11-27 10:41:37,195 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:41:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:41:54,667 - werkzeug - INFO -  * Detected change in 'C:\\Users\\neete\\Desktop\\FD\\app.py', reloading
+2025-11-27 10:41:58,476 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 10:41:58,480 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-11-27 10:42:16,031 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:42:16] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-11-27 10:42:16,112 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:42:16] "GET /user/dashboard HTTP/1.1" 200 -
+2025-11-27 10:42:16,292 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:42:16] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-27 10:42:26,551 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:42:26] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 10:42:26,564 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:42:26] "GET /login HTTP/1.1" 200 -
+2025-11-27 10:42:26,614 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:42:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:42:40,907 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:42:40] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-27 10:42:40,920 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:42:40] "GET /user/dashboard HTTP/1.1" 200 -
+2025-11-27 10:42:40,959 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:42:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:43:16,692 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:43:16] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 10:43:16,702 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:43:16] "GET /login HTTP/1.1" 200 -
+2025-11-27 10:43:16,756 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:43:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:43:27,179 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:43:27] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-27 10:43:27,229 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:43:27] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-11-27 10:43:27,269 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:43:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:44:37,746 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:44:37] "GET /admin/deposit HTTP/1.1" 200 -
+2025-11-27 10:44:37,787 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:44:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:44:51,454 - root - INFO - ADMIN_DEPOSIT: Admin 'admin' (ID: 1) deposited $10,000.00 to user 'priti' (ID: 4). Old balance: $99,950.00, New balance: $109,950.00
+2025-11-27 10:44:51,455 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:44:51] "[32mPOST /admin/deposit HTTP/1.1[0m" 302 -
+2025-11-27 10:44:51,466 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:44:51] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-11-27 10:44:51,510 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:44:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:46:31,644 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:46:31] "GET /admin/deposit HTTP/1.1" 200 -
+2025-11-27 10:46:31,689 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:46:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:46:40,462 - root - INFO - ADMIN_DEPOSIT: Admin 'admin' (ID: 1) deposited $50.00 to user 'roy' (ID: 3). Old balance: $0.00, New balance: $50.00
+2025-11-27 10:46:40,464 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:46:40] "[32mPOST /admin/deposit HTTP/1.1[0m" 302 -
+2025-11-27 10:46:40,484 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:46:40] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-11-27 10:46:40,524 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:46:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:47:36,682 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:47:36] "GET /admin/deposit HTTP/1.1" 200 -
+2025-11-27 10:47:36,719 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:47:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:47:42,630 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:47:42] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 10:47:42,635 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:47:42] "GET /login HTTP/1.1" 200 -
+2025-11-27 10:47:42,674 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:47:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:56:42,688 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:56:42] "GET /login HTTP/1.1" 200 -
+2025-11-27 10:56:42,717 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:56:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 10:56:53,519 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:56:53] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-27 10:56:53,576 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:56:53] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-11-27 10:56:53,648 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:56:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-27 11:20:40,091 - werkzeug - INFO -  * Detected change in 'C:\\Users\\neete\\Desktop\\FD\\app.py', reloading
+2025-11-27 11:20:45,866 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 11:20:45,872 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-11-27 11:31:06,084 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:31:06] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-11-27 11:31:06,224 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:31:06] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-11-27 11:31:06,226 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:31:06] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-11-27 11:31:06,257 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:31:06] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=EuDnBM1jN5uGTYt1JZSi HTTP/1.1" 200 -
+2025-11-27 11:31:06,274 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:31:06] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-11-27 11:34:29,703 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:34:29] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-11-27 11:34:29,734 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:34:29] "GET /static/style.css HTTP/1.1" 200 -
+2025-12-02 08:42:00,889 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:42:00] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 08:42:00,949 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:42:00] "GET /login HTTP/1.1" 200 -
+2025-12-02 08:42:00,995 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:42:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:42:08,725 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:42:08] "GET /login HTTP/1.1" 200 -
+2025-12-02 08:42:09,701 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:42:09] "[32mGET /admin/deposit HTTP/1.1[0m" 302 -
+2025-12-02 08:42:11,061 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:42:11] "[32mGET /admin/dashboard HTTP/1.1[0m" 302 -
+2025-12-02 08:42:12,919 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:42:12] "GET /login HTTP/1.1" 200 -
+2025-12-02 08:42:12,947 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:42:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:42:21,541 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:42:21] "GET /login HTTP/1.1" 200 -
+2025-12-02 08:42:21,567 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:42:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:43:39,316 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.202:5000
+2025-12-02 08:43:39,316 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-02 08:43:39,319 - werkzeug - INFO -  * Restarting with stat
+2025-12-02 08:43:41,205 - werkzeug - WARNING -  * Debugger is active!
+2025-12-02 08:43:41,217 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-12-02 08:43:50,523 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:43:50] "GET / HTTP/1.1" 200 -
+2025-12-02 08:44:12,448 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:44:12] "GET /register HTTP/1.1" 200 -
+2025-12-02 08:44:12,572 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:44:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:44:59,204 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:44:59] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-02 08:44:59,215 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:44:59] "GET /login HTTP/1.1" 200 -
+2025-12-02 08:44:59,268 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:44:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:45:15,177 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:45:15] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 08:45:15,192 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:45:15] "[32mGET /user/dashboard HTTP/1.1[0m" 302 -
+2025-12-02 08:45:15,243 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:45:15] "GET /user/set-initial-balance HTTP/1.1" 200 -
+2025-12-02 08:45:15,285 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:45:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:45:45,966 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:45:45] "[32mPOST /user/set-initial-balance HTTP/1.1[0m" 302 -
+2025-12-02 08:45:46,064 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:45:46] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 08:45:46,142 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:45:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:45:54,023 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:45:54] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 08:45:54,063 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:45:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:46:46,183 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:46:46] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 08:46:46,215 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:46:46] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 08:46:46,283 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:46:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:46:50,760 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:46:50] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 08:46:50,798 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:46:50] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:47:15,652 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:47:15] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 08:47:15,673 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:47:15] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 08:47:15,747 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:47:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:47:18,221 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:47:18] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 08:47:18,257 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:47:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:47:36,368 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:47:36] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 08:47:36,385 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:47:36] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 08:47:36,445 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:47:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:47:57,609 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:47:57] "GET /user/transaction-history HTTP/1.1" 200 -
+2025-12-02 08:47:57,665 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:47:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:48:16,041 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:48:16] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 08:48:16,051 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:48:16] "GET /login HTTP/1.1" 200 -
+2025-12-02 08:48:16,102 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:48:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:48:28,239 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:48:28] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 08:48:28,393 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:48:28] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 08:48:28,451 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:48:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:50:26,501 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:50:26] "GET /admin/deposit HTTP/1.1" 200 -
+2025-12-02 08:50:26,572 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:50:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:51:09,825 - root - INFO - ADMIN_DEPOSIT: Admin 'admin' (ID: 1) deposited $50,000.00 to user 'roy' (ID: 3). Old balance: $50.00, New balance: $50,050.00
+2025-12-02 08:51:09,826 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:51:09] "[32mPOST /admin/deposit HTTP/1.1[0m" 302 -
+2025-12-02 08:51:09,838 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:51:09] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 08:51:09,911 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:51:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:52:05,138 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:52:05] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 08:52:05,145 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:52:05] "GET /login HTTP/1.1" 200 -
+2025-12-02 08:52:05,198 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:52:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 08:52:07,995 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:52:07] "GET /login HTTP/1.1" 200 -
+2025-12-02 08:52:08,022 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 08:52:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:36:49,093 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.127.139.88:5000
+2025-12-02 09:36:49,093 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-02 09:36:49,095 - werkzeug - INFO -  * Restarting with stat
+2025-12-02 09:36:50,620 - werkzeug - WARNING -  * Debugger is active!
+2025-12-02 09:36:50,622 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-12-02 09:36:54,847 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:36:54] "GET / HTTP/1.1" 200 -
+2025-12-02 09:36:59,720 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:36:59] "GET / HTTP/1.1" 200 -
+2025-12-02 09:37:24,476 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:37:24] "GET /register HTTP/1.1" 200 -
+2025-12-02 09:37:24,572 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:37:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:38:03,021 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:38:03] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-02 09:38:03,039 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:38:03] "GET /login HTTP/1.1" 200 -
+2025-12-02 09:38:03,082 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:38:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:39:17,141 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:39:17] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 09:39:17,158 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:39:17] "[32mGET /user/dashboard HTTP/1.1[0m" 302 -
+2025-12-02 09:39:17,178 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:39:17] "GET /user/set-initial-balance HTTP/1.1" 200 -
+2025-12-02 09:39:17,242 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:39:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:39:34,907 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:39:34] "[32mPOST /user/set-initial-balance HTTP/1.1[0m" 302 -
+2025-12-02 09:39:34,970 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:39:34] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 09:39:35,058 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:39:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:39:43,070 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:39:43] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 09:39:43,109 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:39:43] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:40:41,333 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:40:41] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 09:40:41,346 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:40:41] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 09:40:41,389 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:40:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:40:56,668 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:40:56] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 09:40:56,721 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:40:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:41:19,569 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:41:19] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 09:41:19,582 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:41:19] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 09:41:19,640 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:41:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:41:25,479 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:41:25] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 09:41:25,488 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:41:25] "GET /login HTTP/1.1" 200 -
+2025-12-02 09:41:25,526 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:41:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:45:25,523 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:45:25] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 09:45:25,580 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:45:25] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 09:45:25,626 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:45:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:47:27,461 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:47:27] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 09:47:27,504 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:47:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:48:15,082 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:48:15] "GET /admin/deposit HTTP/1.1" 200 -
+2025-12-02 09:48:15,135 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:48:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:48:26,778 - root - INFO - ADMIN_DEPOSIT: Admin 'admin' (ID: 1) deposited $20.00 to user 'tiya' (ID: 6). Old balance: $0.00, New balance: $20.00
+2025-12-02 09:48:26,780 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:48:26] "[32mPOST /admin/deposit HTTP/1.1[0m" 302 -
+2025-12-02 09:48:26,814 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:48:26] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 09:48:26,883 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:48:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:48:37,148 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:48:37] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 09:48:37,160 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:48:37] "GET /login HTTP/1.1" 200 -
+2025-12-02 09:48:37,200 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:48:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:48:48,379 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:48:48] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 09:48:48,391 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:48:48] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 09:48:48,514 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:48:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:49:02,210 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:49:02] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 09:49:02,264 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:49:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:49:24,117 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:49:24] "POST /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 09:49:24,145 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:49:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:49:52,283 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:49:52] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 09:49:52,312 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:49:52] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 09:49:52,370 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:49:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:50:18,149 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:50:18] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 09:50:18,195 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:50:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:50:32,073 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:50:32] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 09:50:32,095 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:50:32] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 09:50:32,148 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:50:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:50:34,380 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:50:34] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 09:50:34,413 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:50:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:50:54,082 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:50:54] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 09:50:54,107 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:50:54] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 09:50:54,194 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:50:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:50:55,899 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:50:55] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 09:50:55,940 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:50:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:51:09,666 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:51:09] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 09:51:09,690 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:51:09] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 09:51:09,752 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:51:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 09:53:49,527 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:53:49] "GET /user/transaction-history HTTP/1.1" 200 -
+2025-12-02 09:53:49,572 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 09:53:49] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 10:55:08,125 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 10:55:08] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 10:55:08,139 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 10:55:08] "GET /login HTTP/1.1" 200 -
+2025-12-02 10:55:08,188 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 10:55:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 10:55:17,087 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 10:55:17] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 10:55:17,184 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 10:55:17] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 10:55:17,221 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 10:55:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 10:55:27,158 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 10:55:27] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 10:55:27,187 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 10:55:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 10:58:15,568 - werkzeug - INFO -  * Detected change in 'C:\\Users\\neete\\Desktop\\FD\\app.py', reloading
+2025-12-02 10:58:16,222 - werkzeug - INFO -  * Restarting with stat
+2025-12-02 10:58:19,830 - werkzeug - WARNING -  * Debugger is active!
+2025-12-02 10:58:19,837 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-12-02 10:59:49,525 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 10:59:49] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 10:59:49,827 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 10:59:49] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-12-02 10:59:49,832 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 10:59:49] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-12-02 10:59:49,898 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 10:59:49] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=cFnGrQpXjnSuM9FTFRpA HTTP/1.1" 200 -
+2025-12-02 10:59:49,918 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 10:59:49] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-12-02 11:00:41,271 - werkzeug - INFO -  * Detected change in 'C:\\Users\\neete\\Desktop\\FD\\app.py', reloading
+2025-12-02 11:00:41,671 - werkzeug - INFO -  * Restarting with stat
+2025-12-02 11:00:45,869 - werkzeug - WARNING -  * Debugger is active!
+2025-12-02 11:00:45,871 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-12-02 11:01:30,416 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:01:30] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:01:30,590 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:01:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:01:30,592 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:01:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:01:30,611 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:01:30] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=jYFsdGVrRp3itn7O3rN0 HTTP/1.1" 200 -
+2025-12-02 11:01:30,640 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:01:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:01:59,154 - werkzeug - INFO -  * Detected change in 'C:\\Users\\neete\\Desktop\\FD\\app.py', reloading
+2025-12-02 11:01:59,519 - werkzeug - INFO -  * Restarting with stat
+2025-12-02 11:02:03,528 - werkzeug - WARNING -  * Debugger is active!
+2025-12-02 11:02:03,534 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-12-02 11:02:28,353 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:02:28] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:02:28,473 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:02:28] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:02:28,474 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:02:28] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:02:28,495 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:02:28] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=B88Vv2QCHV31JlyNCsNX HTTP/1.1" 200 -
+2025-12-02 11:02:28,513 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:02:28] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:02:30,376 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:02:30] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:02:30,446 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:02:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:02:30,447 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:02:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:02:30,461 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:02:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=B88Vv2QCHV31JlyNCsNX HTTP/1.1[0m" 304 -
+2025-12-02 11:02:30,486 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:02:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:03:23,643 - werkzeug - INFO -  * Detected change in 'C:\\Users\\neete\\Desktop\\FD\\app.py', reloading
+2025-12-02 11:03:24,107 - werkzeug - INFO -  * Restarting with stat
+2025-12-02 11:03:27,442 - werkzeug - WARNING -  * Debugger is active!
+2025-12-02 11:03:27,448 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-12-02 11:03:39,124 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:39] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:03:39,268 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:39] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:03:39,270 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:39] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:03:39,278 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:39] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=cR2iyOrCkXVQIja2IHbn HTTP/1.1" 200 -
+2025-12-02 11:03:39,301 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:39] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:03:40,685 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:40] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:03:40,713 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:40] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:03:40,715 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:40] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:03:40,729 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:40] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=cR2iyOrCkXVQIja2IHbn HTTP/1.1[0m" 304 -
+2025-12-02 11:03:40,752 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:40] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,005 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:03:41,042 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,045 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,070 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=cR2iyOrCkXVQIja2IHbn HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,096 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,181 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:03:41,210 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,214 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,231 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=cR2iyOrCkXVQIja2IHbn HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,250 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,398 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:03:41,435 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,439 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,456 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=cR2iyOrCkXVQIja2IHbn HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,489 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,558 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:03:41,611 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,612 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,625 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=cR2iyOrCkXVQIja2IHbn HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,647 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,739 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:03:41,788 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,790 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,808 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=cR2iyOrCkXVQIja2IHbn HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,833 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,900 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:03:41,925 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,933 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,952 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=cR2iyOrCkXVQIja2IHbn HTTP/1.1[0m" 304 -
+2025-12-02 11:03:41,970 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:41] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:03:42,110 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:42] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:03:42,171 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:42] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:03:42,174 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:42] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:03:42,188 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:42] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=cR2iyOrCkXVQIja2IHbn HTTP/1.1[0m" 304 -
+2025-12-02 11:03:42,212 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:42] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:03:42,474 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:42] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:03:42,528 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:42] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:03:42,531 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:42] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:03:42,546 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:42] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=cR2iyOrCkXVQIja2IHbn HTTP/1.1[0m" 304 -
+2025-12-02 11:03:42,568 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:03:42] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:04:35,064 - werkzeug - INFO -  * Detected change in 'C:\\Users\\neete\\Desktop\\FD\\app.py', reloading
+2025-12-02 11:04:35,458 - werkzeug - INFO -  * Restarting with stat
+2025-12-02 11:04:38,919 - werkzeug - WARNING -  * Debugger is active!
+2025-12-02 11:04:38,927 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-12-02 11:04:51,208 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:04:51] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:04:51,336 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:04:51] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:04:51,342 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:04:51] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:04:51,370 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:04:51] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=4q9JfASVXLPM7C4Td8Y5 HTTP/1.1" 200 -
+2025-12-02 11:04:51,381 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:04:51] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:07:30,609 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:07:30] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:07:30,662 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:07:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:07:30,664 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:07:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:07:30,682 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:07:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=4q9JfASVXLPM7C4Td8Y5 HTTP/1.1[0m" 304 -
+2025-12-02 11:07:30,715 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:07:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:08:26,735 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:08:26] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:08:26,795 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:08:26] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:08:26,796 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:08:26] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:08:26,811 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:08:26] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=4q9JfASVXLPM7C4Td8Y5 HTTP/1.1[0m" 304 -
+2025-12-02 11:08:26,837 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:08:26] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 11:14:14,479 - werkzeug - INFO -  * Detected change in 'C:\\Users\\neete\\Desktop\\FD\\app.py', reloading
+2025-12-02 11:14:14,773 - werkzeug - INFO -  * Restarting with stat
+2025-12-02 11:14:16,525 - werkzeug - WARNING -  * Debugger is active!
+2025-12-02 11:14:16,527 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-12-02 11:15:36,994 - werkzeug - INFO -  * Detected change in 'C:\\Users\\neete\\Desktop\\FD\\app.py', reloading
+2025-12-02 11:15:37,289 - werkzeug - INFO -  * Restarting with stat
+2025-12-02 11:15:39,208 - werkzeug - WARNING -  * Debugger is active!
+2025-12-02 11:15:39,211 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-12-02 11:16:28,908 - werkzeug - INFO -  * Detected change in 'C:\\Users\\neete\\Desktop\\FD\\app.py', reloading
+2025-12-02 11:16:29,198 - werkzeug - INFO -  * Restarting with stat
+2025-12-02 11:16:30,945 - werkzeug - WARNING -  * Debugger is active!
+2025-12-02 11:16:30,947 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-12-02 11:16:33,171 - werkzeug - INFO -  * Detected change in 'C:\\Users\\neete\\Desktop\\FD\\app.py', reloading
+2025-12-02 11:16:33,473 - werkzeug - INFO -  * Restarting with stat
+2025-12-02 11:16:35,236 - werkzeug - WARNING -  * Debugger is active!
+2025-12-02 11:16:35,238 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-12-02 11:17:45,471 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:17:45] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 11:17:45,592 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:17:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:18:17,381 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:17] "GET /admin/deposit HTTP/1.1" 200 -
+2025-12-02 11:18:17,425 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:18:22,120 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:22] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 11:18:22,135 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:22] "GET /login HTTP/1.1" 200 -
+2025-12-02 11:18:22,182 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:18:30,337 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:30] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 11:18:30,375 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:30] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 11:18:30,412 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:18:31,965 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:31] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 11:18:32,007 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:18:42,869 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:42] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 11:18:42,912 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:42] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 11:18:42,954 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:18:47,153 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:47] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 11:18:47,196 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:18:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:19:00,201 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:00] "POST /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 11:19:00,228 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:19:14,484 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:14] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 11:19:14,513 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:14] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 11:19:14,554 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:19:19,230 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:19] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 11:19:19,278 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:19:33,924 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:33] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 11:19:33,973 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:33] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 11:19:34,024 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:19:38,970 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:38] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 11:19:38,977 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:38] "GET /login HTTP/1.1" 200 -
+2025-12-02 11:19:39,015 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:19:48,462 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:48] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 11:19:48,507 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:48] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 11:19:48,560 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:19:48] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:22:41,729 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:22:41] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 11:22:41,779 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:22:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:23:41,568 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:23:41] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 11:23:41,614 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:23:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:35:12,045 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:35:12] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 11:35:12,084 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:35:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:36:47,065 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:36:47] "GET /admin/deposit HTTP/1.1" 200 -
+2025-12-02 11:36:47,112 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:36:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:38:40,775 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:38:40] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 11:38:40,802 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:38:40] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 11:38:40,806 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:38:40] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 11:38:40,823 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:38:40] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=OhzJuclsTTgHhYn1EhlM HTTP/1.1" 200 -
+2025-12-02 11:38:40,848 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 11:38:40] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 16:19:29,676 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:29] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 16:19:29,700 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:29] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:19:29,707 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:29] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 16:19:29,731 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:29] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=OhzJuclsTTgHhYn1EhlM HTTP/1.1[0m" 304 -
+2025-12-02 16:19:29,759 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:29] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 16:19:30,630 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:30] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 16:19:30,660 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:19:30,668 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 16:19:30,688 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=OhzJuclsTTgHhYn1EhlM HTTP/1.1[0m" 304 -
+2025-12-02 16:19:30,708 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 16:19:30,830 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:30] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 16:19:30,853 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:19:30,863 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 16:19:30,879 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=OhzJuclsTTgHhYn1EhlM HTTP/1.1[0m" 304 -
+2025-12-02 16:19:30,910 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:30] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-02 16:19:53,256 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:53] "[32mGET /register HTTP/1.1[0m" 302 -
+2025-12-02 16:19:53,269 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:53] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-02 16:19:53,310 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:53] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 16:19:53,364 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:53] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:19:53,366 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:53] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 16:19:53,400 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:19:53] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=OhzJuclsTTgHhYn1EhlM HTTP/1.1[0m" 304 -
+2025-12-02 16:20:55,135 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.127.139.88:5000
+2025-12-02 16:20:55,135 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-12-02 16:20:55,137 - werkzeug - INFO -  * Restarting with stat
+2025-12-02 16:20:57,354 - werkzeug - WARNING -  * Debugger is active!
+2025-12-02 16:20:57,358 - werkzeug - INFO -  * Debugger PIN: 103-404-561
+2025-12-02 16:21:13,294 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:21:13] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-02 16:21:13,365 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:21:13] "[35m[1mGET /admin/dashboard HTTP/1.1[0m" 500 -
+2025-12-02 16:21:13,475 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:21:13] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:21:13,480 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:21:13] "[36mGET /admin/dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-02 16:21:13,640 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:21:13] "GET /admin/dashboard?__debugger__=yes&cmd=resource&f=console.png&s=MAITbt6AdrcyN27VmQpG HTTP/1.1" 200 -
+2025-12-02 16:34:08,869 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:34:08] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 16:34:08,902 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:34:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:34:15,175 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:34:15] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 16:34:15,194 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:34:15] "GET /login HTTP/1.1" 200 -
+2025-12-02 16:34:15,250 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:34:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:36:13,523 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:36:13] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 16:36:13,531 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:36:13] "GET /login HTTP/1.1" 200 -
+2025-12-02 16:36:13,579 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:36:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:36:27,479 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:36:27] "[32mGET /admin/dashboard HTTP/1.1[0m" 302 -
+2025-12-02 16:36:27,488 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:36:27] "GET /login HTTP/1.1" 200 -
+2025-12-02 16:36:27,535 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:36:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:36:31,151 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:36:31] "[32mGET /admin/dashboard HTTP/1.1[0m" 302 -
+2025-12-02 16:36:31,159 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:36:31] "GET /login HTTP/1.1" 200 -
+2025-12-02 16:36:31,203 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:36:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:36:32,969 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:36:32] "GET / HTTP/1.1" 200 -
+2025-12-02 16:37:23,202 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:37:23] "GET /register HTTP/1.1" 200 -
+2025-12-02 16:37:23,257 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:37:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:39:15,893 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:39:15] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-02 16:39:15,898 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:39:15] "GET /login HTTP/1.1" 200 -
+2025-12-02 16:39:15,936 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:39:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:39:35,218 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:39:35] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 16:39:35,237 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:39:35] "[32mGET /user/dashboard HTTP/1.1[0m" 302 -
+2025-12-02 16:39:35,259 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:39:35] "GET /user/set-initial-balance HTTP/1.1" 200 -
+2025-12-02 16:39:35,329 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:39:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:39:51,915 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:39:51] "[32mPOST /user/set-initial-balance HTTP/1.1[0m" 302 -
+2025-12-02 16:39:51,969 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:39:51] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 16:39:52,007 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:39:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:40:02,112 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:40:02] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 16:40:02,157 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:40:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:40:51,835 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:40:51] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 16:40:51,875 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:40:51] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 16:40:51,960 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:40:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:40:58,667 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:40:58] "GET /user/make-transaction HTTP/1.1" 200 -
+2025-12-02 16:40:58,728 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:40:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:41:11,999 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:41:11] "[32mPOST /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 16:41:12,025 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:41:12] "GET /user/dashboard HTTP/1.1" 200 -
+2025-12-02 16:41:12,113 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:41:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:41:53,661 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:41:53] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-02 16:41:53,670 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:41:53] "GET /login HTTP/1.1" 200 -
+2025-12-02 16:41:53,727 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:41:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:42:05,954 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:42:05] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-02 16:42:05,984 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:42:05] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 16:42:06,062 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:42:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:44:35,549 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:44:35] "GET /admin/deposit HTTP/1.1" 200 -
+2025-12-02 16:44:35,610 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:44:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:47:29,259 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:47:29] "[32mGET /user/make-transaction HTTP/1.1[0m" 302 -
+2025-12-02 16:47:29,298 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:47:29] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 16:47:29,333 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:47:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-02 16:47:51,627 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:47:51] "[32mGET /user/dashboard HTTP/1.1[0m" 302 -
+2025-12-02 16:48:03,458 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:48:03] "GET /admin/dashboard HTTP/1.1" 200 -
+2025-12-02 16:48:03,494 - werkzeug - INFO - 127.0.0.1 - - [02/Dec/2025 16:48:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

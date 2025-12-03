@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Initial Balance - Fraud Detection System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2>🏦 Fraud Detection System</h2>
+            <div class="nav-links">
+                <a href="{{ url_for('logout') }}" class="btn btn-sm btn-danger">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <div class="form-container">
+            <div class="form-box">
+                <h1>💰 Set Initial Balance</h1>
+                <p class="subtitle">Welcome! Please set your initial account balance to start making transactions.</p>
+
+                <form method="POST" action="{{ url_for('set_initial_balance') }}">
+                    <div class="form-group">
+                        <label for="initial_balance">Initial Balance ($) *</label>
+                        <input type="number" id="initial_balance" name="initial_balance" step="0.01" min="0" required autofocus>
+                        <small>Enter your starting account balance. This can be changed later by an administrator.</small>
+                    </div>
+
+                    <div class="info-box" style="background: #fff3cd; padding: 1rem; border-radius: 8px; margin: 1rem 0; border-left: 4px solid #ffc107;">
+                        <strong>⚠️ Important:</strong> This is a one-time setup. Your balance will be used automatically for all future transactions.
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Set Balance</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Deposit - Fraud Detection System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2>🏦 Fraud Detection System - Admin</h2>
+            <div class="nav-links">
+                <span>Welcome, <strong>{{ session.username }}</strong> (Admin)</span>
+                <a href="{{ url_for('admin_dashboard') }}" class="btn btn-sm btn-secondary">Dashboard</a>
+                <a href="{{ url_for('logout') }}" class="btn btn-sm btn-danger">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <div class="form-container">
+            <div class="form-box">
+                <h1>💰 Admin Deposit</h1>
+                <p class="subtitle">Add money to any user account (no fraud detection)</p>
+
+                <form method="POST" action="{{ url_for('admin_deposit') }}">
+                    <div class="form-group">
+                        <label for="username">Target Username *</label>
+                        <input type="text" id="username" name="username" required autofocus placeholder="Enter username">
+                        <small>Enter the username of the account to deposit money into</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="amount">Deposit Amount ($) *</label>
+                        <input type="number" id="amount" name="amount" step="0.01" min="0.01" required placeholder="0.00">
+                        <small>Enter the amount to deposit (must be positive)</small>
+                    </div>
+
+                    <div class="info-box" style="background: #fff3cd; padding: 1rem; border-radius: 8px; margin: 1rem 0; border-left: 4px solid #ffc107;">
+                        <strong>⚠️ Admin Action:</strong> This deposit will bypass fraud detection and be logged for audit purposes.
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Deposit Money</button>
+                        <a href="{{ url_for('admin_dashboard') }}" class="btn btn-secondary">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+
