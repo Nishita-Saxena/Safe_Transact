@@ -1,2 +1,15 @@
 data/
 *.csv
+*.xlsx
+*.zip
+
+__pycache__/
+
+venv/
+
+logs/
+
+*.pkl
+*.joblib
+
+instance/
