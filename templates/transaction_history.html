@@ -1,89 +1,258 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Transaction History - Fraud Detection System</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transaction History – Fraud Detection</title>
+
+<style>
+:root{
+  --bg-dark:#0f172a;
+  --bg-mid:#111827;
+  --bg-card:#1f2933;
+  --primary:#38bdf8;
+  --secondary:#22c55e;
+  --danger:#ef4444;
+  --warning:#facc15;
+  --text:#e5e7eb;
+  --muted:#9ca3af;
+}
+
+*{box-sizing:border-box;font-family:Inter,system-ui,Segoe UI,sans-serif}
+
+body{
+  margin:0;
+  background:linear-gradient(180deg,var(--bg-dark),var(--bg-mid));
+  color:var(--text);
+}
+
+/* NAVBAR */
+.navbar{
+  background:#020617;
+  padding:1rem 2rem;
+  border-bottom:1px solid rgba(255,255,255,.05);
+}
+.nav-container{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.nav-links a{
+  margin-left:.5rem;
+  padding:.4rem .8rem;
+  border-radius:6px;
+  text-decoration:none;
+  color:#fff;
+  font-size:.85rem;
+}
+.btn-primary{background:var(--primary)}
+.btn-secondary{background:#334155}
+.btn-danger{background:var(--danger)}
+
+/* HEADER */
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:2rem 1.5rem 4rem;
+}
+.dashboard-header{
+  margin-bottom:2rem;
+}
+.dashboard-header h1{
+  font-size:2.2rem;
+  margin:0;
+}
+.dashboard-header p{
+  color:var(--muted);
+}
+
+/* TABLE */
+.table-container{
+  background:linear-gradient(180deg,#020617,#020617aa);
+  border-radius:14px;
+  padding:1rem;
+  overflow-x:auto;
+  box-shadow:0 20px 40px rgba(0,0,0,.4);
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:900px;
+}
+thead{
+  background:#020617;
+}
+th,td{
+  padding:.8rem;
+  text-align:center;
+  font-size:.85rem;
+  white-space:nowrap;
+}
+th{
+  color:var(--primary);
+  font-weight:600;
+}
+tbody tr{
+  border-bottom:1px solid rgba(255,255,255,.05);
+  transition:background .3s ease;
+}
+tbody tr:hover{
+  background:rgba(56,189,248,.05);
+}
+
+/* FRAUD ROW */
+.fraud-row{
+  background:rgba(239,68,68,.08);
+}
+.fraud-row:hover{
+  background:rgba(239,68,68,.15);
+}
+
+/* BADGES */
+.badge{
+  padding:.25rem .6rem;
+  border-radius:999px;
+  font-size:.75rem;
+  font-weight:600;
+}
+.badge-success{background:rgba(34,197,94,.2);color:var(--secondary)}
+.badge-danger{background:rgba(239,68,68,.2);color:var(--danger)}
+
+.badge-payment{background:#0ea5e920}
+.badge-transfer{background:#22c55e20}
+.badge-cash_out{background:#facc1520}
+.badge-debit{background:#a855f720}
+
+/* PROBABILITY */
+.probability{
+  font-weight:600;
+}
+.high-prob{color:var(--danger)}
+.medium-prob{color:var(--warning)}
+.low-prob{color:var(--secondary)}
+
+/* SUMMARY */
+.summary-box{
+  margin-top:2rem;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:1rem;
+}
+.summary-box div{
+  background:linear-gradient(180deg,#020617,#020617aa);
+  padding:1.5rem;
+  border-radius:14px;
+  box-shadow:0 10px 25px rgba(0,0,0,.35);
+}
+.summary-box h3{
+  margin-top:0;
+  color:var(--primary);
+}
+
+/* EMPTY */
+.empty-state{
+  background:linear-gradient(180deg,#020617,#020617aa);
+  padding:3rem;
+  text-align:center;
+  border-radius:14px;
+}
+.empty-state a{
+  color:var(--primary);
+  text-decoration:none;
+  font-weight:600;
+}
+</style>
 </head>
+
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <h2>🏦 Fraud Detection System</h2>
-            <div class="nav-links">
-                <a href="{{ url_for('user_dashboard') }}" class="btn btn-sm btn-secondary">Dashboard</a>
-                <a href="{{ url_for('make_transaction') }}" class="btn btn-sm btn-primary">Make Transaction</a>
-                <a href="{{ url_for('logout') }}" class="btn btn-sm btn-danger">Logout</a>
-            </div>
-        </div>
-    </nav>
 
-    <div class="container">
-        <div class="dashboard-header">
-            <h1>Transaction History</h1>
-            <p>All your transactions</p>
-        </div>
-
-        {% if transactions %}
-            <div class="table-container">
-                <table class="data-table">
-                    <thead>
-                        <tr>
-                            <th>ID</th>
-                            <th>Type</th>
-                            <th>Amount</th>
-                            <th>Old Balance Org</th>
-                            <th>Old Balance Dest</th>
-                            <th>Step</th>
-                            <th>Fraud Status</th>
-                            <th>Fraud Probability</th>
-                            <th>Date & Time</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        {% for transaction in transactions %}
-                        <tr class="{% if transaction.isFraud == 1 %}fraud-row{% endif %}">
-                            <td>{{ transaction.id }}</td>
-                            <td><span class="badge badge-{{ transaction.type.lower() }}">{{ transaction.type }}</span></td>
-                            <td>${{ "%.2f"|format(transaction.amount) }}</td>
-                            <td>${{ "%.2f"|format(transaction.oldbalanceOrg) }}</td>
-                            <td>${{ "%.2f"|format(transaction.oldbalanceDest) }}</td>
-                            <td>{{ transaction.step }}</td>
-                            <td>
-                                {% if transaction.isFraud == 1 %}
-                                    <span class="badge badge-danger">⚠️ FRAUD</span>
-                                {% else %}
-                                    <span class="badge badge-success">✓ SAFE</span>
-                                {% endif %}
-                            </td>
-                            <td>
-                                <span class="probability {% if transaction.probability > 0.5 %}high-prob{% elif transaction.probability > 0.3 %}medium-prob{% else %}low-prob{% endif %}">
-                                    {{ "%.2f"|format(transaction.probability * 100) }}%
-                                </span>
-                            </td>
-                            <td>{{ transaction.timestamp.strftime('%Y-%m-%d %H:%M:%S') }}</td>
-                        </tr>
-                        {% endfor %}
-                    </tbody>
-                </table>
-            </div>
-
-            <div class="summary-box">
-                <h3>Summary</h3>
-                <p><strong>Total Transactions:</strong> {{ transactions|length }}</p>
-                <p><strong>Fraudulent Transactions:</strong> 
-                    {% set fraud_count = transactions|selectattr('isFraud', 'equalto', 1)|list|length %}
-                    {{ fraud_count }}
-                </p>
-                <p><strong>Safe Transactions:</strong> {{ transactions|length - fraud_count }}</p>
-            </div>
-        {% else %}
-            <div class="empty-state">
-                <p>No transactions found. <a href="{{ url_for('make_transaction') }}">Make your first transaction</a></p>
-            </div>
-        {% endif %}
+<nav class="navbar">
+  <div class="nav-container">
+    <h2>🏦 Fraud Detection System</h2>
+    <div class="nav-links">
+      <a href="{{ url_for('user_dashboard') }}" class="btn-secondary">Dashboard</a>
+      <a href="{{ url_for('make_transaction') }}" class="btn-primary">Make Transaction</a>
+      <a href="{{ url_for('logout') }}" class="btn-danger">Logout</a>
     </div>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="dashboard-header">
+    <h1>Transaction History</h1>
+    <p>Every transaction, analysed & tracked</p>
+  </div>
+
+{% if transactions %}
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Type</th>
+          <th>Amount</th>
+          <th>Old Org</th>
+          <th>Old Dest</th>
+          <th>Step</th>
+          <th>Status</th>
+          <th>Risk</th>
+          <th>Date</th>
+        </tr>
+      </thead>
+      <tbody>
+      {% for transaction in transactions %}
+        <tr class="{% if transaction.isFraud == 1 %}fraud-row{% endif %}">
+          <td>{{ transaction.id }}</td>
+          <td><span class="badge badge-{{ transaction.type.lower() }}">{{ transaction.type }}</span></td>
+          <td>${{ "%.2f"|format(transaction.amount) }}</td>
+          <td>${{ "%.2f"|format(transaction.oldbalanceOrg) }}</td>
+          <td>${{ "%.2f"|format(transaction.oldbalanceDest) }}</td>
+          <td>{{ transaction.step }}</td>
+          <td>
+            {% if transaction.isFraud == 1 %}
+              <span class="badge badge-danger">FRAUD</span>
+            {% else %}
+              <span class="badge badge-success">SAFE</span>
+            {% endif %}
+          </td>
+          <td>
+            <span class="probability {% if transaction.probability > 0.5 %}high-prob{% elif transaction.probability > 0.3 %}medium-prob{% else %}low-prob{% endif %}">
+              {{ "%.1f"|format(transaction.probability*100) }}%
+            </span>
+          </td>
+          <td>{{ transaction.timestamp.strftime('%Y-%m-%d %H:%M') }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="summary-box">
+    <div>
+      <h3>Total</h3>
+      <p>{{ transactions|length }}</p>
+    </div>
+    <div>
+      <h3>Fraud</h3>
+      {% set fraud_count = transactions|selectattr('isFraud','equalto',1)|list|length %}
+      <p>{{ fraud_count }}</p>
+    </div>
+    <div>
+      <h3>Safe</h3>
+      <p>{{ transactions|length - fraud_count }}</p>
+    </div>
+  </div>
+
+{% else %}
+  <div class="empty-state">
+    <p>No transactions yet.</p>
+    <a href="{{ url_for('make_transaction') }}">Make your first transaction →</a>
+  </div>
+{% endif %}
+</div>
+
 </body>
 </html>
-
-

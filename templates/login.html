@@ -4,15 +4,176 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login - Fraud Detection System</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+        :root {
+            --dark-blue: #0f1f3d;
+            --dark-blue-light: #1b2f5a;
+            --beige: #f5f1e8;
+            --orange: #f4a261;
+            --orange-soft: #f7b77c;
+            --text-light: #ffffff;
+            --border-light: #d9d4c8;
+            --shadow-soft: rgba(0, 0, 0, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--dark-blue), var(--dark-blue-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            padding: 20px;
+        }
+
+        .auth-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .auth-box {
+            background-color: var(--beige);
+            width: 100%;
+            max-width: 420px;
+            padding: 35px 30px;
+            border-radius: 12px;
+            box-shadow: 0 15px 35px var(--shadow-soft);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .auth-box:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--dark-blue);
+            margin-bottom: 6px;
+            font-size: 1.8rem;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #555;
+            font-size: 0.95rem;
+            margin-bottom: 25px;
+        }
+
+        .alert {
+            padding: 10px 12px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+
+        .alert-success {
+            background-color: #e7f6ed;
+            color: #256d3b;
+        }
+
+        .alert-danger {
+            background-color: #fdecea;
+            color: #a12622;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 0.9rem;
+            color: var(--dark-blue);
+            font-weight: 600;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px 12px;
+            border-radius: 6px;
+            border: 1px solid var(--border-light);
+            font-size: 0.95rem;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: var(--orange);
+            box-shadow: 0 0 0 2px rgba(244, 162, 97, 0.25);
+        }
+
+        button {
+            width: 100%;
+            padding: 11px;
+            border-radius: 6px;
+            border: none;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            background-color: var(--dark-blue);
+            color: var(--text-light);
+            transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        button:hover {
+            background-color: var(--dark-blue-light);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .auth-footer {
+            margin-top: 22px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .auth-footer a {
+            color: var(--orange);
+            font-weight: 600;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .auth-footer a:hover {
+            color: var(--orange-soft);
+            text-decoration: underline;
+        }
+
+        .admin-note {
+            margin-top: 12px;
+            font-size: 0.8rem;
+            color: #666;
+        }
+
+        @media (max-width: 480px) {
+            .auth-box {
+                padding: 28px 22px;
+            }
+        }
+    </style>
 </head>
+
 <body>
     <div class="container">
         <div class="auth-container">
             <div class="auth-box">
-                <h1>🔐 Login</h1>
+                <h1>Login</h1>
                 <p class="subtitle">Banking Fraud Detection System</p>
-                
+
                 {% with messages = get_flashed_messages(with_categories=true) %}
                     {% if messages %}
                         {% for category, message in messages %}
@@ -20,29 +181,31 @@
                         {% endfor %}
                     {% endif %}
                 {% endwith %}
-                
+
                 <form method="POST" action="{{ url_for('login') }}">
                     <div class="form-group">
                         <label for="username">Username</label>
                         <input type="text" id="username" name="username" required autofocus>
                     </div>
-                    
+
                     <div class="form-group">
                         <label for="password">Password</label>
                         <input type="password" id="password" name="password" required>
                     </div>
-                    
-                    <button type="submit" class="btn btn-primary">Login</button>
+
+                    <button type="submit">Login</button>
                 </form>
-                
+
                 <div class="auth-footer">
-                    <p>Don't have an account? <a href="{{ url_for('register') }}">Register here</a></p>
-                    <p class="admin-note">Admin: username='admin', password='admin123'</p>
+                    <p>Don't have an account? 
+                        <a href="{{ url_for('register') }}">Register here</a>
+                    </p>
+                    <p class="admin-note">
+                        Admin: username <strong>admin</strong>, password <strong>admin123</strong>
+                    </p>
                 </div>
             </div>
         </div>
     </div>
 </body>
 </html>
-
-

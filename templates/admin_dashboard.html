@@ -1,306 +1,310 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Dashboard - Fraud Detection System</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <style>
-        /* ===== Sidebar ===== */
-        body {
-            margin: 0;
-            font-family: 'Segoe UI', sans-serif;
-            background: #f4f6f8;
-            color: #333;
-        }
-        .sidebar {
-            position: fixed;
-            height: 100%;
-            width: 220px;
-            background: #1f2937;
-            color: #fff;
-            padding-top: 20px;
-            transition: width 0.3s;
-        }
-        .sidebar h2 {
-            text-align: center;
-            margin-bottom: 30px;
-            font-size: 1.2rem;
-        }
-        .sidebar a {
-            display: block;
-            color: #cfd8dc;
-            padding: 12px 20px;
-            text-decoration: none;
-            margin: 4px 0;
-            border-radius: 6px;
-            transition: background 0.2s;
-        }
-        .sidebar a:hover {
-            background: #374151;
-            color: #fff;
-        }
-        .sidebar .active {
-            background: #4b5563;
-            color: #fff;
-        }
-        .main-content {
-            margin-left: 220px;
-            padding: 20px 30px;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard – Fraud Detection</title>
 
-        /* ===== Dashboard Cards ===== */
-        .cards-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: 20px;
-            margin-bottom: 30px;
-        }
-        .card {
-            background: #fff;
-            border-radius: 10px;
-            padding: 20px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
-        }
-        .card h3 {
-            margin: 0;
-            font-size: 1rem;
-            color: #555;
-        }
-        .card .stat-value {
-            font-size: 1.8rem;
-            font-weight: bold;
-            margin-top: 10px;
-        }
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 
-        /* ===== Collapsible Sections ===== */
-        .section {
-            margin-bottom: 30px;
-        }
-        .section h2 {
-            cursor: pointer;
-            background: #e5e7eb;
-            padding: 10px 15px;
-            border-radius: 8px;
-            user-select: none;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .section-content {
-            display: none;
-            margin-top: 15px;
-        }
-        .section.active .section-content {
-            display: block;
-        }
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-        /* ===== Table Styles ===== */
-        .table-container {
-            overflow-x: auto;
-        }
-        .data-table {
-            width: 100%;
-            border-collapse: collapse;
-            background: #fff;
-            border-radius: 8px;
-            overflow: hidden;
-        }
-        .data-table th, .data-table td {
-            padding: 12px 15px;
-            text-align: left;
-        }
-        .data-table th {
-            background: #f3f4f6;
-        }
-        .data-table tr:nth-child(even) {
-            background: #f9fafb;
-        }
-        .fraud-row td {
-            background: #ffe6e6;
-            font-weight: bold;
-        }
-        .badge {
-            padding: 3px 8px;
-            border-radius: 6px;
-            font-size: 0.8rem;
-            color: #fff;
-        }
-        .badge-danger { background: #ef4444; }
-        .badge-success { background: #22c55e; }
-        .badge-warning { background: #f59e0b; }
-        .charts-container {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 30px;
-            justify-content: space-between;
-        }
-        .chart-container {
-            flex: 1 1 45%;
-            background: #fff;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-        }
-    </style>
+<style>
+:root{
+  --bg-dark:#020617;
+  --bg-mid:#0f172a;
+  --bg-card:#020617dd;
+  --primary:#38bdf8;
+  --success:#22c55e;
+  --danger:#ef4444;
+  --warning:#facc15;
+  --text:#e5e7eb;
+  --muted:#9ca3af;
+}
+
+*{box-sizing:border-box;font-family:Inter,system-ui,sans-serif}
+
+body{
+  margin:0;
+  background:linear-gradient(180deg,var(--bg-dark),var(--bg-mid));
+  color:var(--text);
+  overflow-x:hidden;
+}
+
+/* NAV */
+.navbar{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:#020617ee;
+  backdrop-filter:blur(10px);
+  padding:1rem 2rem;
+}
+.nav-container{
+  max-width:1300px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.nav-links span{margin-right:1rem;color:var(--muted)}
+.nav-links a{
+  padding:.4rem .9rem;
+  border-radius:8px;
+  text-decoration:none;
+  color:white;
+  font-size:.85rem;
+  margin-left:.3rem;
+}
+.btn-primary{background:var(--primary)}
+.btn-danger{background:var(--danger)}
+
+/* HERO */
+.hero{
+  height:60vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at top,rgba(56,189,248,.15),transparent 60%);
+}
+.hero h1{
+  font-size:3rem;
+}
+.hero p{
+  color:var(--muted);
+}
+
+/* SECTIONS */
+.section{
+  max-width:1300px;
+  margin:auto;
+  padding:4rem 2rem;
+}
+
+/* STATS */
+.stats-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1.5rem;
+}
+.stat-card{
+  background:var(--bg-card);
+  padding:2rem;
+  border-radius:20px;
+  box-shadow:0 20px 50px rgba(0,0,0,.45);
+  position:relative;
+  overflow:hidden;
+}
+.stat-card::after{
+  content:"";
+  position:absolute;
+  inset:auto -30% -40% -30%;
+  height:120%;
+  background:radial-gradient(circle,var(--primary),transparent 70%);
+  opacity:.05;
+}
+.stat-card h3{margin:0;color:var(--muted)}
+.stat-value{
+  font-size:2.5rem;
+  font-weight:700;
+  margin-top:.5rem;
+}
+.danger{color:var(--danger)}
+.warning{color:var(--warning)}
+
+/* TABLE */
+.table-container{
+  background:var(--bg-card);
+  padding:1rem;
+  border-radius:20px;
+  overflow-x:auto;
+}
+table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:1000px;
+}
+th,td{
+  padding:.8rem;
+  text-align:center;
+  font-size:.85rem;
+}
+th{color:var(--primary)}
+tr{
+  border-bottom:1px solid rgba(255,255,255,.05);
+}
+tr:hover{
+  background:rgba(56,189,248,.05);
+}
+.fraud-row{
+  background:rgba(239,68,68,.1);
+}
+
+/* BADGES */
+.badge{
+  padding:.25rem .6rem;
+  border-radius:999px;
+  font-size:.7rem;
+  font-weight:600;
+}
+.badge-danger{background:rgba(239,68,68,.2);color:var(--danger)}
+.badge-success{background:rgba(34,197,94,.2);color:var(--success)}
+
+/* CHARTS */
+.charts{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:2rem;
+}
+.chart-card{
+  background:var(--bg-card);
+  padding:2rem;
+  border-radius:20px;
+  box-shadow:0 20px 50px rgba(0,0,0,.45);
+}
+
+/* PARALLAX STRIP */
+.parallax{
+  height:40vh;
+  background:linear-gradient(180deg,#020617,transparent),
+             url("https://images.unsplash.com/photo-1555949963-aa79dcee981c") center/cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.parallax h2{
+  font-size:2.5rem;
+}
+</style>
 </head>
+
 <body>
-    <div class="sidebar">
-        <h2>🏦 Admin Panel</h2>
-        <a href="{{ url_for('admin_dashboard') }}" class="active">Dashboard</a>
-        <a href="{{ url_for('admin_deposit') }}">💰 Deposit Money</a>
-        <a href="{{ url_for('logout') }}">🚪 Logout</a>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <h2>🏦 Fraud Detection – Admin</h2>
+    <div class="nav-links">
+      <span>Welcome, <strong>{{ session.username }}</strong></span>
+      <a href="{{ url_for('admin_deposit') }}" class="btn-primary">Deposit</a>
+      <a href="{{ url_for('logout') }}" class="btn-danger">Logout</a>
     </div>
+  </div>
+</nav>
 
-    <div class="main-content">
-        <!-- Dashboard Stats -->
-        <div class="cards-grid">
-            <div class="card">
-                <h3>Total Transactions</h3>
-                <p class="stat-value">{{ total_transactions }}</p>
-            </div>
-            <div class="card">
-                <h3>Fraud Detected</h3>
-                <p class="stat-value">{{ fraud_transactions }}</p>
-            </div>
-            <div class="card">
-                <h3>Fraud Percentage</h3>
-                <p class="stat-value">{{ fraud_percentage }}%</p>
-            </div>
-            <div class="card">
-                <h3>Total Users</h3>
-                <p class="stat-value">{{ total_users }}</p>
-            </div>
-        </div>
+<section class="hero">
+  <div>
+    <h1>Fraud Intelligence Center</h1>
+    <p>Monitor, detect and analyse financial threats in real time</p>
+  </div>
+</section>
 
-        <!-- Collapsible Sections -->
-        <div class="section" onclick="toggleSection(this)">
-            <h2>🚨 Recent Fraud Alerts <span>▼</span></h2>
-            <div class="section-content">
-                {% if recent_fraud %}
-                <div class="table-container">
-                    <table class="data-table">
-                        <thead>
-                            <tr>
-                                <th>ID</th>
-                                <th>User ID</th>
-                                <th>Type</th>
-                                <th>Amount</th>
-                                <th>Probability</th>
-                                <th>Date</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            {% for transaction in recent_fraud %}
-                            <tr class="fraud-row">
-                                <td>{{ transaction.id }}</td>
-                                <td>{{ transaction.user_id }}</td>
-                                <td><span class="badge badge-{{ transaction.type.lower() }}">{{ transaction.type }}</span></td>
-                                <td>${{ "%.2f"|format(transaction.amount) }}</td>
-                                <td>{{ "%.2f"|format(transaction.probability * 100) }}%</td>
-                                <td>{{ transaction.timestamp.strftime('%Y-%m-%d %H:%M') }}</td>
-                            </tr>
-                            {% endfor %}
-                        </tbody>
-                    </table>
-                </div>
-                {% else %}
-                <p>No recent fraud alerts.</p>
-                {% endif %}
-            </div>
-        </div>
-
-        <div class="section" onclick="toggleSection(this)">
-            <h2>💰 Recent Admin Deposits <span>▼</span></h2>
-            <div class="section-content">
-                {% if recent_admin_deposits %}
-                <div class="table-container">
-                    <table class="data-table">
-                        <thead>
-                            <tr>
-                                <th>ID</th>
-                                <th>User ID</th>
-                                <th>Amount</th>
-                                <th>Old Balance</th>
-                                <th>New Balance</th>
-                                <th>Date & Time</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            {% for deposit in recent_admin_deposits %}
-                            <tr>
-                                <td>{{ deposit.id }}</td>
-                                <td>{{ deposit.user_id }}</td>
-                                <td><span class="badge badge-success">+${{ "%.2f"|format(deposit.amount) }}</span></td>
-                                <td>${{ "%.2f"|format(deposit.oldbalanceOrg) }}</td>
-                                <td>${{ "%.2f"|format(deposit.oldbalanceDest) }}</td>
-                                <td>{{ deposit.timestamp.strftime('%Y-%m-%d %H:%M:%S') }}</td>
-                            </tr>
-                            {% endfor %}
-                        </tbody>
-                    </table>
-                </div>
-                {% else %}
-                <p>No admin deposits yet.</p>
-                {% endif %}
-            </div>
-        </div>
-
-        <!-- Charts -->
-        <div class="section" onclick="toggleSection(this)">
-            <h2>📊 Fraud Analytics <span>▼</span></h2>
-            <div class="section-content charts-container">
-                <div class="chart-container">
-                    <h3>Fraud Distribution by Type</h3>
-                    <canvas id="fraudPieChart"></canvas>
-                </div>
-                <div class="chart-container">
-                    <h3>Transaction Trends</h3>
-                    <canvas id="transactionBarChart"></canvas>
-                </div>
-            </div>
-        </div>
+<section class="section">
+  <div class="stats-grid">
+    <div class="stat-card">
+      <h3>Total Transactions</h3>
+      <div class="stat-value">{{ total_transactions }}</div>
     </div>
+    <div class="stat-card">
+      <h3>Frauds Detected</h3>
+      <div class="stat-value danger">{{ fraud_transactions }}</div>
+    </div>
+    <div class="stat-card">
+      <h3>Fraud Percentage</h3>
+      <div class="stat-value warning">{{ fraud_percentage }}%</div>
+    </div>
+  </div>
+</section>
 
-    <script>
-        function toggleSection(section) {
-            section.classList.toggle('active');
-        }
+<div class="parallax">
+  <h2>Fraud Patterns Don’t Lie</h2>
+</div>
 
-        document.addEventListener('DOMContentLoaded', function() {
-            // Pie Chart
-            const pieLabels = [{% for type, count in fraud_by_type %}'{{ type }}'{% if not loop.last %}, {% endif %}{% endfor %}];
-            const pieData = [{% for type, count in fraud_by_type %}{{ count }}{% if not loop.last %}, {% endif %}{% endfor %}];
+<section class="section">
+  <div class="charts">
+    <div class="chart-card">
+      <h3>Fraud vs Safe Transactions</h3>
+      <canvas id="fraudPie"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>Fraud by Transaction Type</h3>
+      <canvas id="fraudType"></canvas>
+    </div>
+  </div>
+</section>
 
-            new Chart(document.getElementById('fraudPieChart').getContext('2d'), {
-                type: 'pie',
-                data: { labels: pieLabels, datasets: [{ data: pieData, backgroundColor: ['#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0', '#9966FF'] }] },
-                options: { responsive: true }
-            });
+<section class="section">
+  <h2>Recent Fraud Alerts</h2>
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th><th>User</th><th>Type</th><th>Amount</th><th>Risk</th><th>Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for transaction in recent_fraud %}
+        <tr class="fraud-row">
+          <td>{{ transaction.id }}</td>
+          <td>{{ transaction.user_id }}</td>
+          <td>{{ transaction.type }}</td>
+          <td>${{ "%.2f"|format(transaction.amount) }}</td>
+          <td><span class="badge badge-danger">{{ "%.1f"|format(transaction.probability*100) }}%</span></td>
+          <td>{{ transaction.timestamp.strftime('%Y-%m-%d %H:%M') }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
 
-            // Bar Chart
-            const chartDates = {{ chart_dates|tojson }};
-            const legitCounts = {{ daily_legit|tojson }};
-            const fraudCounts = {{ daily_fraud|tojson }};
+<script>
+gsap.registerPlugin(ScrollTrigger);
 
-            new Chart(document.getElementById('transactionBarChart').getContext('2d'), {
-                type: 'bar',
-                data: {
-                    labels: chartDates,
-                    datasets: [
-                        { label: 'Legitimate', data: legitCounts, backgroundColor: 'rgba(75,192,192,0.6)' },
-                        { label: 'Fraud', data: fraudCounts, backgroundColor: 'rgba(255,99,132,0.6)' }
-                    ]
-                },
-                options: { responsive: true, scales: { y: { beginAtZero:true } } }
-            });
-        });
-    </script>
+/* Animations */
+gsap.from(".stat-card",{
+  scrollTrigger:{trigger:".stats-grid",start:"top 80%"},
+  y:50,opacity:0,stagger:.2,duration:1
+});
+gsap.from(".chart-card",{
+  scrollTrigger:{trigger:".charts",start:"top 80%"},
+  scale:.8,opacity:0,stagger:.3,duration:1
+});
+
+/* Charts */
+new Chart(document.getElementById("fraudPie"),{
+  type:"doughnut",
+  data:{
+    labels:["Safe","Fraud"],
+    datasets:[{
+      data:[{{ total_transactions - fraud_transactions }},{{ fraud_transactions }}],
+      backgroundColor:["#008000","#bd3039"]
+    }]
+  }
+});
+
+new Chart(document.getElementById("fraudType"),{
+  type:"bar",
+  data:{
+    labels:[{% for t,c in fraud_by_type %}"{{ t }}",{% endfor %}],
+    datasets:[{
+      label:"Fraud Count",
+      data:[{% for t,c in fraud_by_type %}{{ c }},{% endfor %}],
+      backgroundColor:"#dfff00"
+    }]
+  },
+  options:{plugins:{legend:{display:false}}}
+});
+</script>
+
 </body>
 </html>
